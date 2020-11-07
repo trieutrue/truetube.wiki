@@ -24,11 +24,11 @@ WeTube, a YouTube clone, is a video-sharing application that allows users to pub
 * Logged in users can comment on videos
 * Logged in users can edit and update their own comments
 
-### 6. Search for Videos & Users (11/27/2020, 2 Days)
+### 6. Search for Videos & Users (11/26/2020, 2 Days)
 * Users can use the search bar to look for videos
 * Users can search for content creators and their content
 
-### 7. Production README (11/26/2020, 1/2 Days)
+### 7. Production README (11/27/2020, 1/2 Days)
 
 ***
 
