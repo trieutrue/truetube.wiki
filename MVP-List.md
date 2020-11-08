@@ -1,6 +1,6 @@
 ## Description
 
-WeTube, a YouTube clone, is a video-sharing application that allows users to publicly share and store videos to be viewed by other users. Users will have access to watch, comment, and leave a like or dislike for videos.
+WeTube, a YouTube clone, is a video-sharing application that allows users to publicly share and store videos to be viewed by other users. Users will have access to watch, comment, and leave a like or dislike on videos.
 
 ## MVPs
 
