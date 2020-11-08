@@ -47,11 +47,16 @@
 
 ## `likes`
 
-| column name     | data type | details                   |
-|-----------------|:---------:|---------------------------|
-|`id`             | integer   | not null, primary key     |
-|`liker_id`       | integer   | not null, indexed, unique |
-|`video_id`       | integer   | not null, indexed, unique |
-|`created_at`     | datetime  | not null                  |
-|`updated_at`     | datetime  | not null                  |
+| column name     | data type | details                        |
+|-----------------|:---------:|--------------------------------|
+|`id`             | integer   | not null, primary key          |
+|`is_liked?`      | boolean   | `default: null`         |
+|`liker_id`       | integer   | not null, indexed, foreign key |
+|`video_id`       | integer   | not null, indexed, foreign key |
+|`created_at`     | datetime  | not null                       |
+|`updated_at`     | datetime  | not null                       |
+
+* `liker_id` references `users`
+* `video_id` references `videos`
+* index on `[:video_id, :liker_id], unique: true`
 
