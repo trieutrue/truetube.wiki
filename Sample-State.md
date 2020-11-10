@@ -68,7 +68,7 @@
       }
     },
     ui: {
-      loading: false,
+      loading: true/false,
       modal: false
     },
     errors: {
