@@ -1,30 +1,52 @@
-## HTML
-* `GET /` `StaticPagesController#root`
+`Components` structure:
+* `Root`
+  * `App`
+    * `MainNav`
+      * `SearchBarForm`
+      * Form Link
+      * Login/Channel Dropdown
+        * Channel Link
+        * Logout Link
+      * Side Nav Button
+    * `SideNav`
+      * Home Link
+      * Trending Link
+      * Subscriptions Link
+      * `SubscriptionsIndex` **(BONUS)**
+        * `SubscriptionsIndexItem`
+    * `Main Component`
 
-## API Endpoints
+`Main Component` structure:
+* `/`
+  * `VideoIndex` 
+    * `VideoIndexItem`
 
-### `users`
-* `GET /api/users` - returns users information of uploaded videos and for the Search feature
-* `POST /api/users` - account creation
+* `/login`
+  * `SessionForm`
 
-### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `/signup`
+  * `SessionForm`
 
-### `videos`
-* `GET /api/videos` - returns relevant videos (filtered by data/params)
-* `GET /api/videos/:id` - returns a video
-* `POST /api/videos` - upload a video
-* `PATCH /api/videos/:id` - update a video's info
-* `DELETE /api/video/:id` - delete a video
+* `/channel/:channel_id`
+  * `VideoIndex`
+    * `VideoIndexItem`
 
+* `/videos/:videoId`
+  * `VideoShow`
+  * `VideoNav`
+    * `LikeForm`?
+  * `UpNextComponent`
+    * `VideoIndex`
+  * `CommentsIndex`
+    * `CommentForm`
+    * `CommentsIndexItem`
 
-### `comments`
-* `GET /api/videos/:video_id/comments` - return comments from the associated video
-* `POST /api/videos/:video_id/comments` - create a comment for the associated video
-* `PATCH /api/comments/:id` - edit a comment
-* `DELETE /api/comments/:id` - delete a comment
+* `/videos/new`
+  * `VideoForm`
 
-### `likes`
-* `POST /api/videos/:video_id/likes` - like or dislike a video
-* `DELETE /api/videos/:video_id/likes` - delete a like or dislike
+* `/videos/:video_id/edit`
+  * `VideoForm`
+
+* `/results`
+  * `SearchIndex`
+    * `SearchIndexItem`
