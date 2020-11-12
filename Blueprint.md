@@ -3,7 +3,7 @@
   * `App`
     * `MainNav`
       * `SearchBarForm`
-      * Form Link
+      * Upload Form Link
       * Login/Channel Dropdown
         * Channel Link
         * Logout Link
