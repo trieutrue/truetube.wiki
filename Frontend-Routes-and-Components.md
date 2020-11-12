@@ -3,15 +3,7 @@
   * `App`
     * `MainNav`
       * `SearchBarForm`
-      * Form Link
-      * Login/Channel Dropdown
-        * Channel Link
-        * Logout Link
-      * Side Nav Button
     * `SideNav`
-      * Home Link
-      * Trending Link
-      * Subscriptions Link
       * `SubscriptionsIndex` **(BONUS)**
         * `SubscriptionsIndexItem`
     * `Main Component`
