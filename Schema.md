@@ -67,3 +67,17 @@
 * index on `votable_id`
 * index on `voter_id`
 
+## `views` **(bonus)**
+
+| column name       | data type | details                        |
+|-------------------|:---------:|--------------------------------|
+|`id`               | integer   | not null, primary key          |
+|`video_id`         | integer   | not null, indexed, foreign key |
+|`viewer_id`        | integer   | not null, indexed, foreign key | ??? how to incorporate anonymous views
+|`created_at`       | datetime  | not null                       |
+|`updated_at`       | datetime  | not null                       |
+
+* `video_id` references `videos`
+* `viewer_id` references `users` ***(q: how to incorporate anonymous views?)***
+* index on `video_id`
+* index on `viewer_id`
