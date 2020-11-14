@@ -43,21 +43,27 @@
 
 * `author_id` references `users`
 * `video_id` references `videos`
+* `parent_comment_id` references `comments`
 * index on `video_id`
 * index on `author_id`
+* index on `parent_comment_id`
 
-## `likes`
+## `votes`
 
 | column name     | data type | details                        |
 |-----------------|:---------:|--------------------------------|
 |`id`             | integer   | not null, primary key          |
-|`is_liked?`      | boolean   | not null                       |
-|`liker_id`       | integer   | not null, indexed, foreign key |
-|`video_id`       | integer   | not null, indexed, foreign key |
+|`is_voted?`      | boolean   | not null                       |
+|`voter_id`       | integer   | not null, indexed, foreign key |
+|`votable_id`     | integer   | not null, indexed, foreign key |
+|`votable_type`   | string    | not null, indexed, foreign key |
 |`created_at`     | datetime  | not null                       |
 |`updated_at`     | datetime  | not null                       |
 
-* `liker_id` references `users`
-* `video_id` references `videos`
-* index on `[:video_id, :liker_id], unique: true`
+* `voter_id` references `users`
+* `votable_id` references `videos` or `comments`
+* `[:votable_id, :votable_type]` polymorphic reference to `videos` or `comments`
+* index on `[:votable_type, :votable_id, :voter_id], unique: true`
+* index on `votable_id`
+* index on `voter_id`
 
