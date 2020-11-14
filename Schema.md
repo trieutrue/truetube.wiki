@@ -73,7 +73,7 @@
 |-------------------|:---------:|--------------------------------|
 |`id`               | integer   | not null, primary key          |
 |`video_id`         | integer   | not null, indexed, foreign key |
-|`viewer_id`        | integer   | not null, indexed, foreign key | ??? how to incorporate anonymous views
+|`viewer_id`        | integer   | not null, indexed, foreign key |
 |`created_at`       | datetime  | not null                       |
 |`updated_at`       | datetime  | not null                       |
 
@@ -81,3 +81,18 @@
 * `viewer_id` references `users` ***(q: how to incorporate anonymous views?)***
 * index on `video_id`
 * index on `viewer_id`
+
+## `subscriptions` **(bonus)**
+
+| column name       | data type | details                        |
+|-------------------|:---------:|--------------------------------|
+|`id`               | integer   | not null, primary key          |
+|`subscriber_id`    | integer   | not null, indexed, foreign key |
+|`channel_id`       | integer   | not null, indexed, foreign key | 
+|`created_at`       | datetime  | not null                       |
+|`updated_at`       | datetime  | not null                       |
+
+* `subscriber_id` references `users`
+* `channel_id` references `users` 
+* index on `[:channel_id, :subscriber_id], unique: true`
+* index on `subscriber_id`
