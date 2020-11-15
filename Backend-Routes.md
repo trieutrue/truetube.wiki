@@ -6,6 +6,7 @@
 ### `users`
 * `GET /api/users` - returns users information of uploaded videos and for the Search feature
 * `POST /api/users` - account creation
+* `GET /api/users/results?search_query=${user_input}` - returns users that match the search query
 
 ### `session`
 * `POST /api/session` - log in
@@ -17,6 +18,7 @@
 * `POST /api/videos` - upload a video
 * `PATCH /api/videos/:id` - update a video's info
 * `DELETE /api/video/:id` - delete a video
+* `GET /api/videos/results?search_query=${user_input}` - returns videos that match the search query
 
 
 ### `comments`
