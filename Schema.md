@@ -5,6 +5,8 @@
 |`id`             | integer   | not null, primary key     |
 |`username`       | string    | not null, indexed, unique |
 |`email`          | string    | not null, indexed, unique |
+|`first_name`     | string    | not null                  |
+|`last_name`      | string    | not null                  |
 |`password_digest`| string    | not null                  |
 |`session_token`  | string    | not null, indexed, unique |
 |`created_at`     | datetime  | not null                  |
@@ -67,7 +69,7 @@
 * index on `votable_id`
 * index on `voter_id`
 
-## `views` **(bonus)**
+## `views` (bonus)
 
 | column name       | data type | details                        |
 |-------------------|:---------:|--------------------------------|
@@ -82,7 +84,23 @@
 * index on `video_id`
 * index on `viewer_id`
 
-## `subscriptions` **(bonus)**
+## `channels` (bonus)
+
+| column name       | data type | details                        |
+|-------------------|:---------:|--------------------------------|
+|`id`               | integer   | not null, primary key          |
+|`name`             | string    | not null                       |
+|`description`      | string    |                                |
+|`links`            | string    |                                |
+|`user_id`          | integer   | not null, indexed, foreign key | 
+|`created_at`       | datetime  | not null                       |
+|`updated_at`       | datetime  | not null                       |
+
+* `channel_id` references `users` 
+* index on `user_id`
+
+
+## `subscriptions` (bonus)
 
 | column name       | data type | details                        |
 |-------------------|:---------:|--------------------------------|
@@ -93,6 +111,6 @@
 |`updated_at`       | datetime  | not null                       |
 
 * `subscriber_id` references `users`
-* `channel_id` references `users` 
+* `channel_id` references `channel` 
 * index on `[:channel_id, :subscriber_id], unique: true`
 * index on `subscriber_id`
