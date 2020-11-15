@@ -29,15 +29,17 @@
     * `LikeForm`?
   * `UpNextComponent`
     * `VideoIndex`
+      * `VideoIndexItem`
   * `CommentsIndex`
-    * `CommentForm`
+    * `CreateCommentForm`
+    * `EditCommentForm`
     * `CommentsIndexItem`
 
 * `/videos/new`
-  * `VideoForm`
+  * `VideoUploadForm`
 
 * `/videos/:video_id/edit`
-  * `VideoForm`
+  * `VideoUpdateForm`
 
 * `/results`
   * `SearchIndex`
