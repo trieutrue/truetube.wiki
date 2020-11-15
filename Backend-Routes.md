@@ -38,5 +38,5 @@
 * `PATCH /api/channels/:channel_id` -edit a channel
 
 ### `subscriptions` (bonus)
-* `POST /api/users/:user_id/subscriptions - subscribe to a channel
+* `POST /api/users/:user_id/subscriptions` - subscribe to a channel
 * `DELETE /api/users/:user_id/subscriptions/:id` - unsubscribe from a channel 
