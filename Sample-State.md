@@ -21,7 +21,7 @@
         3: {
           id: 3,
           username: "peoplesband",
-          email: peoples_band@peoplesband.com 
+          email: "peoples_band@peoplesband.com"
         }
       },
       videos: {
@@ -64,7 +64,7 @@
           id: 1,
           body: "This is the most helpful video about HTML I've found on WeTube",
           replies: [11],
-          upvoteCount: 4
+          upvoteCount: 4,
           authorId: 2,
           videoId: 3,
           parentCommentId: null,
@@ -74,7 +74,7 @@
           id: 11,
           body: "This video is trash!",
           replies: [],
-          upvoteCount: -3
+          upvoteCount: -3,
           authorId: 1,
           videoId: 4,
           parentCommentId: 1,
