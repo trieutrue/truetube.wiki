@@ -2,16 +2,21 @@
 * `Root`
   * `App`
     * `MainNav`
+      * Side Nav Button
+      * Logo
       * `SearchBarForm`
       * Upload Form Link
       * Login/Channel Dropdown
         * Channel Link
         * Logout Link
-      * Side Nav Button
+      * Category Filter Bar (if logged in)
     * `SideNav`
       * Home Link
       * Trending Link
       * Subscriptions Link
+      * Library Link
+      * History Link
+      * Liked videos Link
       * `SubscriptionsIndex` **(BONUS)**
         * `SubscriptionsIndexItem`
     * `Main Component`
@@ -20,6 +25,9 @@
 * `/`
   * `VideoIndex` 
     * `VideoIndexItem`
+      * Channel Name
+      * ViewCount
+      * Date (i.e. 2 days, 4 weeks, 6 months, 1 year)
 
 * `/login`
   * `SessionForm`
@@ -34,7 +42,14 @@
 * `/videos/:videoId`
   * `VideoShow`
   * `VideoNav`
-    * `LikeForm`?
+    * `ViewCount`
+    * `UploadDate` (i.e. Dec 18, 2020)
+    * `LikeCount`
+      * `LikeForm || LikeButton`?
+    * `DislikeCount`
+      * `DislikeForm || DislikeButton`?
+    * Share Button
+      * `modal: true`
   * `UpNextComponent`
     * `VideoIndex`
   * `CommentsIndex`
@@ -42,10 +57,10 @@
     * `CommentsIndexItem`
 
 * `/videos/new`
-  * `VideoForm`
+  * `CreateVideoForm`
 
 * `/videos/:video_id/edit`
-  * `VideoForm`
+  * `UpdateVideoForm`
 
 * `/results`
   * `SearchIndex`
