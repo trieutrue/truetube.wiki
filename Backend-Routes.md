@@ -33,6 +33,10 @@
 ### `views` (bonus)
 * `POST /api/videos/:video_id/views` - adds a view for the associated video
 
+### `channels` (bonus)
+* `POST /api/channels` - create a channel
+* `PATCH /api/channels/:channel_id` -edit a channel
+
 ### `subscriptions` (bonus)
 * `POST /api/users/:user_id/subscriptions - subscribe to a channel
 * `DELETE /api/users/:user_id/subscriptions/:id` - unsubscribe from a channel 
