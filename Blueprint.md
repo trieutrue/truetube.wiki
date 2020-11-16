@@ -38,6 +38,10 @@
 * `/channel/:channel_id`
   * `VideoIndex`
     * `VideoIndexItem`
+      * ViewCount
+      * Date (i.e. 2 days, 4 weeks, 6 months, 1 year)
+  * `FeaturedChannelIndex` (on other peoples channel)
+    * `ChannelIndexItem`
 
 * `/videos/:videoId`
   * `VideoShow`
