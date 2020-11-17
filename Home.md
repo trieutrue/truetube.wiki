@@ -2,7 +2,7 @@ Welcome to the WeTube wiki!
 
 # WeTube Design Documents
 
-[WeTube Live](https://github.com/ttran193/WeTube/wiki/Home)
+[WeTube Live](https://we-tube-app.herokuapp.com/)
 * [MVP List](https://github.com/ttran193/WeTube/wiki/MVP-List)
 * [Schema](https://github.com/ttran193/WeTube/wiki/Schema)
 * [Sample State](https://github.com/ttran193/WeTube/wiki/Sample-State)
